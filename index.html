@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IR Niyantrac Chatbot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="bg-gray-100 font-sans">
+    <!-- Chatbot toggle button -->
+    <button id="chatbot-toggle"
+      class="fixed bottom-4 right-4 bg-blue-600 text-white rounded-full p-4 shadow-lg hover:bg-blue-700">
+      💬
+    </button>
+
+    <!-- Chatbot UI will be injected here -->
+    <div id="chatbot-container"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
